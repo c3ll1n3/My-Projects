@@ -1,0 +1,126 @@
+/* General styling */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: arials,sans-serif;
+    background-color: #EAF4FB;
+    color: #263B50;
+}
+ /* header  */
+ .header{
+    background-color: #B9D5EA;
+    text-align: center;
+    padding: 30px;
+ }
+ .header h1{
+    font-size: 32px;
+    margin-bottom: 10px;
+ }
+ .header p{
+    font-size: 16px;
+ }
+  /* main containe  */
+  .container{
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+  }
+  .stats{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+ }
+ .stats-card{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+ }
+ .stats-card h3{
+    font-size: 28px;
+    color: #5794bd;
+ }
+ /* task form  */
+ .task-form-section{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+ }
+ h2{
+    margin-bottom: 20px;
+ }
+ form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+ }
+ input,select{
+    padding: 12px;
+    border: 1px solid #B9D5EA;
+    border-radius: 8px;
+    font-size: 15px;
+ }
+ button{
+    background-color: #8DBDDF;
+    color: #263B50;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+ }
+ button:hover{
+    background-color: #6EA8D2;
+ }
+
+ /* search and filters  */
+ .task-control{
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+ }
+ .filter-buttons{
+    display: flex;
+    gap: 10px;
+ }
+
+ /* task list  */
+ .task-list-section{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+ }
+ #tasklist{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+ }
+
+ #emptymessage{
+    text-align: center;
+    color: #7980a3;
+    padding: 20px;
+ }
+
+ /* mobile responsiveness  */
+ @media (max-width:600px){
+    .stats{
+        flex-direction: column;
+    }
+    .container{
+        padding: 12px;
+    }
+    .filter-buttons{
+        flex-wrap: wrap;
+    }
+ }

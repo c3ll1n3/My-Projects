@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Task Tracker</h1>
+        <p>Organize your day,one task at a time.</p>
+    </header>
+    <main class="container">
+        <section class="stats">
+            <div class="stats-card">
+                <h3><span id="taskLeft">0</span></h3>
+                <p>Task Left</p>
+            </div>
+
+            <div class="stats-card">
+                <h3><span id="taskCompleted">0</span></h3>
+                <p>Completed</p>
+            </div>
+        </section>
+        <section class="task-form-section">
+            <h2>Add A New Task</h2>
+            <form id="taskForm">
+                <label for="taskTitle">Task Title</label>
+                <input type="text" placeholder="What do you need to do" id="taskTitle" required>
+
+                <label for="taskCategory">Task Category</label>
+                <select id="taskCategory">
+                    <option value="">Choose category</option>
+                    <option value="Study">Study</option>
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                </select>
+
+                <label for="taskPriority">Priority</label>
+                <select id="taskPriority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+                <button type="submit">+Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-control">
+            <input type="search" id="searchinput" placeholder=" 🔍Search tasks...">
+            <div class="filter-buttons">
+            <button data-filter="all">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="completed">Compeleted</button>
+             </div>
+
+             <label for="categoriesFilter"> Filter by Categories</label>
+            <select" id="categoryFilter"> 
+              <option value="all">All Categories</option>
+              <option value="study">Study</option>
+              <option value="Work">Work</option>
+              <option value="personal">Personal</option>
+             </select>
+        </section>
+
+        <section class="task-list-section">
+        <h2>My Tasks</h2>
+        <div id="taskList"></div>
+        <p id="emptymessage">No tasks yet.Add your first task!</p>
+        </section>
+    </main>
+    <script src="app.js"></script>
+    
+</body>
+</html>
